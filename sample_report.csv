@@ -1,0 +1,8 @@
+Organism,Antibiotic,Result
+E. coli,Amoxicillin,Resistant
+E. coli,Ceftriaxone,Susceptible
+E. coli,Ciprofloxacin,Resistant
+Klebsiella pneumoniae,Ceftriaxone,Resistant
+Klebsiella pneumoniae,Imipenem,Susceptible
+Staphylococcus aureus,Vancomycin,Susceptible
+Staphylococcus aureus,Oxacillin,Resistant
